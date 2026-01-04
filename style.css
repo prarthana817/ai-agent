@@ -1,0 +1,54 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #eaf6f8;
+    padding: 20px;
+}
+
+.container {
+    background: white;
+    max-width: 900px;
+    margin: auto;
+    padding: 20px;
+    border: 2px solid #6bbcd1;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 3px solid #2c9caf;
+    padding-bottom: 10px;
+}
+
+.header span {
+    background: #2c9caf;
+    color: white;
+    padding: 3px 10px;
+    border-radius: 4px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+td {
+    border: 1px solid #bcdde5;
+    padding: 8px;
+    height: 32px;
+}
+
+.section td {
+    background: #2c9caf;
+    color: white;
+    font-weight: bold;
+}
+
+.bigbox {
+    height: 90px;
+}
+
+input[type="checkbox"] {
+    transform: scale(1.2);
+}
